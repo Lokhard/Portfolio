@@ -28,8 +28,8 @@ test('FORMA quantity changes persist and are capped', () => {
   run('setQuantity("arc",0)');
   assert.equal(store.get('forma-cart-v1'),'{}');
 });
-test('public portfolio contains the two selected projects only', () => {
+test('public portfolio contains the three selected projects only', () => {
   const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
-  assert.equal((html.match(/<article class="project"/g)||[]).length,2);
-  for(const project of ['forma','orbita']) assert.ok(html.includes(project+'/index.html'));
+  assert.equal((html.match(/<article class="project"/g)||[]).length,3);
+  for(const project of ['forma','orbita','veyra']) assert.ok(html.includes(project+'/index.html'));
 });

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VEYRA H01 — концепт премиальных наушников. Интерактивная предметная студия, материалы и объёмный дизайн.">
+  <meta name="theme-color" content="#17191a">
+  <title>VEYRA H01 — Звук в своей форме</title>
+  <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="studio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="wordmark" href="#top" aria-label="VEYRA, начало страницы">VEYRA</a>
+      <nav aria-label="Навигация проекта"><a href="#materials">Материалы</a><a href="#studio">Студия</a></nav>
+      <a class="nav-back" href="../index.html">Портфолио <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">VEYRA / H01</p>
+          <h1 id="hero-heading">Звук в<br>своей <em>форме.</em></h1>
+          <p>Тактильная керамика, лёгкие металлические дуги и глубокий графит. Концепт наушников, в котором форма говорит не меньше звука.</p>
+          <a class="button primary" href="#studio">Открыть студию <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-scene" data-depth>
+          <div class="hero-halo" aria-hidden="true"></div>
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="hero-floor" aria-hidden="true"></div>
+          <div class="product-shadow" aria-hidden="true"></div>
+          <picture class="hero-product">
+            <source media="(max-width: 650px)" srcset="img/headphones-small.webp">
+            <img src="img/headphones.webp" width="1050" height="1050" alt="Наушники VEYRA с керамическими чашами цвета слоновой кости, металлической дужкой и графитовыми амбушюрами" fetchpriority="high">
+          </picture>
+          <span class="scene-credit">Предметная визуализация · H01</span>
+        </div>
+      </div>
+      <div class="container hero-foot"><a href="#materials">Исследовать дизайн <span aria-hidden="true">↓</span></a><span>Керамика / Металл / Ткань</span></div>
+    </section>
+    <section class="materials" id="materials" aria-labelledby="materials-heading">
+      <div class="container material-grid">
+        <div class="material-copy">
+          <p class="eyebrow">Дизайн и материалы</p>
+          <h2 id="materials-heading">Детали,<br>которые <em>чувствуешь.</em></h2>
+          <p class="material-intro">Выбери материал, чтобы рассмотреть его вблизи.</p>
+          <div class="material-controls" role="group" aria-label="Материалы изделия">
+            <button class="material active" data-material="ceramic" aria-pressed="true" type="button">
+              <span class="swatch ceramic" aria-hidden="true"></span><span><strong>Керамика</strong><small>Глянцевая поверхность чаши</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="material" data-material="metal" aria-pressed="false" type="button">
+              <span class="swatch metal" aria-hidden="true"></span><span><strong>Металл</strong><small>Тонкая дуга и медный обод</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="material" data-material="fabric" aria-pressed="false" type="button">
+              <span class="swatch fabric" aria-hidden="true"></span><span><strong>Ткань</strong><small>Фактура амбушюр</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+        <figure class="material-view" data-focused="ceramic">
+          <div class="material-frame">
+            <img src="img/headphones.webp" width="1050" height="1050" alt="Крупный план выбранного материала наушников" loading="lazy">
+            <div class="detail-focus" aria-hidden="true"></div>
+          </div>
+          <figcaption><span id="material-name">Керамическая чаша</span><span id="material-detail">Слоновая кость и мягкие блики</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="studio" id="studio" aria-labelledby="studio-heading">
+      <div class="container studio-head">
+        <div><p class="eyebrow">Интерактивная студия</p><h2 id="studio-heading">Свет меняет <em>всё.</em></h2></div>
+        <p>Меняй свет и наклон сцены. Наведи курсор, проведи пальцем по изделию или используй ползунки.</p>
+      </div>
+      <div class="container studio-layout">
+        <div class="stage" data-depth data-light="warm">
+          <div class="stage-halo" aria-hidden="true"></div>
+          <div class="stage-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="stage-floor" aria-hidden="true"></div>
+          <div class="hero-stage-shadow" aria-hidden="true"></div>
+          <img class="stage-product" src="img/headphones.webp" width="1050" height="1050" alt="Модель H01 на интерактивной виртуальной студийной сцене" loading="lazy" draggable="false">
+          <div class="stage-label"><span>H01</span><span id="scene-mode">Тёплый свет</span></div>
+        </div>
+        <div class="studio-panel">
+          <h3>Настройка сцены</h3>
+          <fieldset>
+            <legend>Освещение</legend>
+            <div class="lighting">
+              <button type="button" class="light-choice selected" aria-pressed="true" data-light="warm"><span class="light-dot warm"></span>Тёплый</button>
+              <button type="button" class="light-choice" aria-pressed="false" data-light="cool"><span class="light-dot cool"></span>Холодный</button>
+              <button type="button" class="light-choice" aria-pressed="false" data-light="neutral"><span class="light-dot neutral"></span>Нейтральный</button>
+            </div>
+          </fieldset>
+          <label class="range-label" for="intensity">Яркость <output id="intensity-value" for="intensity">70%</output></label>
+          <input id="intensity" type="range" min="20" max="100" value="70" aria-label="Яркость подсветки">
+          <label class="range-label" for="tilt">Наклон <output id="tilt-value" for="tilt">0°</output></label>
+          <input id="tilt" type="range" min="-12" max="12" value="0">
+          <button class="button secondary" type="button" id="reset">Сбросить сцену <span aria-hidden="true">↺</span></button>
+          <p class="studio-note">Визуальная демонстрация: эффект параллакса, не полноценная вращаемая 3D-модель.</p>
+        </div>
+      </div>
+    </section>
+    <section class="end" aria-label="О концепте">
+      <div class="container end-grid">
+        <div><p class="eyebrow">VEYRA / H01</p><h2>Форма —<br>часть <em>ощущения.</em></h2></div>
+        <div><p>Самостоятельный учебный концепт предметного дизайна и интерактивного сайта. Изделие и изображения вымышлены, не предназначены для продажи.</p><a class="button primary" href="../index.html">К другим работам <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><a class="wordmark" href="#top">VEYRA</a><span>Концепт портфолио · 2026</span><a href="#top">Наверх ↑</a></footer>
+  <noscript><p class="nojs">Интерактивная студия требует JavaScript. Остальные разделы доступны без него.</p></noscript>
+</body>
+</html>

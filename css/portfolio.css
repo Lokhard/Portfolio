@@ -1,4 +1,4 @@
-/* Portfolio — a restrained editorial index of two independent projects. */
+/* Portfolio — a restrained editorial index of three independent projects. */
 :root {
   --paper: #f5f4ef;
   --ink: #212620;
@@ -64,3 +64,9 @@ h1,h2,h3,p { margin: 0; }
   html { scroll-behavior: auto; }
   .preview img,.open { transition: none; }
 }
+
+.veyra-preview { isolation:isolate; background:radial-gradient(ellipse at 72% 49%,#6b4d40,#292526 42%,#1b1c1d 75%); display:grid; grid-template-columns: .9fr 1.1fr; align-items:center; padding:clamp(.8rem,3vw,2rem); }
+.veyra-preview > img { width:100%; height:auto; object-fit:contain; transform:rotate(-8deg); filter:drop-shadow(14px 18px 14px #0008); }
+.veyra-preview:hover > img { transform:rotate(-6deg) scale(1.04); }
+.veyra-preview-type { font-weight:700; color:#f5ede5; font-size:clamp(1.5rem,4.2vw,4.1rem); letter-spacing:-.075em; line-height:.94; }
+.veyra-preview-type em { font-family:Georgia,serif; color:#e3b396; font-weight:400; }
