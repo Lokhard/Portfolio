@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FORMA. Предметы для дома, свет и текстиль. Демонстрационный магазин.">
+<title>Каталог | FORMA</title><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/pages.css">
+<script defer src="js/data.js"></script><script defer src="js/cart-state.js"></script><script defer src="js/catalog.js"></script><script defer src="js/product-dialog.js"></script><link rel="stylesheet" href="css/studio.css"></head>
+<body><a class="skip" href="#main">К содержанию</a><header class="head wrap">
+  <a class="mark" href="index.html" aria-label="FORMA, главная">FORMA<span>.</span></a>
+  <nav class="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html" aria-current="page">Каталог</a><a href="cart.html">Корзина <span class="count" data-count>0</span></a></nav>
+</header>
+<main class="wrap" id="main"><header class="title rise"><p class="tag"><span></span> Серия 01 / 2026</p><h1>Каталог<span>.</span></h1><p class="lead">Шесть предметов. Выбери то, что подходит твоему дому.</p></header>
+<div class="catalog-tools" hidden><div class="filters" role="group" aria-label="Категория товара">
+  <button type="button" aria-pressed="true" data-filter="all">Всё</button><button type="button" aria-pressed="false" data-filter="Свет">Свет</button><button type="button" aria-pressed="false" data-filter="Объекты">Объекты</button><button type="button" aria-pressed="false" data-filter="Текстиль">Текстиль</button>
+</div>
+<div class="catalog-inputs"><label>Поиск<input type="search" id="catalog-search" placeholder="Название или тип" autocomplete="off"></label><label>Сортировка<select id="catalog-sort"><option value="default">По коллекции</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></label></div></div>
+<noscript><p>Каталог доступен без JavaScript. Для фильтров и корзины включи JavaScript.</p></noscript>
+<p class="status" id="catalog-status" role="status"></p>
+<p class="catalog-empty" id="catalog-empty" hidden>Нет подходящих предметов. Попробуй другой запрос.</p>
+<div class="grid catalog">
+    <article class="card" data-group="Свет" id="arc">
+      <img alt="Настольная лампа Arc 01" src="img/arc.svg" width="500" height="240">
+      <div class="card-body"><div><h2>Arc 01</h2><p>Настольная лампа</p></div><strong>44 900 ₸</strong></div>
+      <button type="button" class="detail-link" data-detail="arc">Подробнее ↗</button>
+      <button class="btn buy" type="button" data-add="arc" aria-label="В корзину: Arc 01">В корзину <span aria-hidden="true">＋</span></button>
+    </article>
+    <article class="card" data-group="Объекты" id="fold">
+      <img alt="Поднос для мелочей Fold 02" src="img/fold.svg" width="500" height="240">
+      <div class="card-body"><div><h2>Fold 02</h2><p>Поднос для мелочей</p></div><strong>12 900 ₸</strong></div>
+      <button type="button" class="detail-link" data-detail="fold">Подробнее ↗</button>
+      <button class="btn buy" type="button" data-add="fold" aria-label="В корзину: Fold 02">В корзину <span aria-hidden="true">＋</span></button>
+    </article>
+    <article class="card" data-group="Свет" id="line">
+      <img alt="Напольный светильник Line 03" src="img/line.svg" width="500" height="240">
+      <div class="card-body"><div><h2>Line 03</h2><p>Напольный светильник</p></div><strong>79 900 ₸</strong></div>
+      <button type="button" class="detail-link" data-detail="line">Подробнее ↗</button>
+      <button class="btn buy" type="button" data-add="line" aria-label="В корзину: Line 03">В корзину <span aria-hidden="true">＋</span></button>
+    </article>
+    <article class="card" data-group="Объекты" id="still">
+      <img alt="Керамическая ваза Still 04" src="img/still.svg" width="500" height="240">
+      <div class="card-body"><div><h2>Still 04</h2><p>Керамическая ваза</p></div><strong>16 900 ₸</strong></div>
+      <button type="button" class="detail-link" data-detail="still">Подробнее ↗</button>
+      <button class="btn buy" type="button" data-add="still" aria-label="В корзину: Still 04">В корзину <span aria-hidden="true">＋</span></button>
+    </article>
+    <article class="card" data-group="Свет" id="halo">
+      <img alt="Подвесной светильник Halo 05" src="img/halo.svg" width="500" height="240">
+      <div class="card-body"><div><h2>Halo 05</h2><p>Подвесной светильник</p></div><strong>59 900 ₸</strong></div>
+      <button type="button" class="detail-link" data-detail="halo">Подробнее ↗</button>
+      <button class="btn buy" type="button" data-add="halo" aria-label="В корзину: Halo 05">В корзину <span aria-hidden="true">＋</span></button>
+    </article>
+    <article class="card" data-group="Текстиль" id="grid">
+      <img alt="Шерстяной плед Grid 06" src="img/grid.svg" width="500" height="240">
+      <div class="card-body"><div><h2>Grid 06</h2><p>Шерстяной плед</p></div><strong>25 900 ₸</strong></div>
+      <button type="button" class="detail-link" data-detail="grid">Подробнее ↗</button>
+      <button class="btn buy" type="button" data-add="grid" aria-label="В корзину: Grid 06">В корзину <span aria-hidden="true">＋</span></button>
+    </article>
+</div><aside class="cart-dock" aria-label="Корзина" hidden><span>В корзине: <strong data-count>0</strong></span><a class="btn" href="cart.html">Открыть корзину ↗</a></aside>
+<dialog id="product-dialog" aria-labelledby="product-title">
+  <div class="product-layout">
+    <div class="product-visual"><img id="product-image" alt="" width="500" height="240"></div>
+    <div class="product-info"><button type="button" class="dialog-close" aria-label="Закрыть карточку">×</button><p class="tag"><span></span> Коллекция / 01</p><h2 id="product-title"></h2><p id="product-type"></p><strong id="product-price"></strong><p id="product-description"></p><dl id="product-specs"></dl><label for="product-quantity">Количество</label><input id="product-quantity" type="number" min="1" max="99" value="1"><button type="button" class="btn" id="product-add">Добавить в корзину ↗</button><p id="product-feedback" class="status" role="status"></p><a href="cart.html">Перейти в корзину ↗</a></div>
+  </div>
+</dialog></main>
+<footer class="foot wrap"><div><a class="mark" href="index.html">FORMA<span>.</span></a><p>Свет и предметы для дома.</p></div><div><a href="catalog.html">В каталог ↗</a><p>Демонстрационный магазин. Без оплаты и доставки.</p></div></footer><div class="wrap portfolio-back"><a href="../index.html">← Все проекты</a></div>
+</body></html>

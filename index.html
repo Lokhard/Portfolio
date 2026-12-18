@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Алан — начинающий frontend-разработчик из Астаны. Два интерактивных веб-концепта: магазин FORMA и цифровая выставка ORBITA.">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta property="og:title" content="Алан — frontend-портфолио">
+  <meta property="og:description" content="Два интерактивных веб-концепта: e-commerce и creative development.">
+  <title>Алан | Frontend-портфолио</title>
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script defer src="shared/reveal.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="top wrap">
+    <a class="brand" href="index.html">Алан<span> / </span>Web</a>
+    <nav aria-label="Навигация портфолио">
+      <a href="#projects">Проекты</a>
+      <a href="#about">Обо мне</a>
+      <a href="https://github.com/Lokhard">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <p class="meta">Астана, Казахстан · Frontend</p>
+      <h1 id="title">Сайты.<br><em>Интерфейсы.</em><br>Анимация.</h1>
+      <div class="intro-bottom">
+        <p>Привет, я Алан. Изучаю веб-разработку и создаю адаптивные интерфейсы на HTML, CSS и JavaScript. Особый интерес — интерактивность, визуальные эффекты и логика интерфейсов.</p>
+        <a class="open" href="#projects">Посмотреть работы</a>
+      </div>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-head"><h2 id="projects-title">Избранные работы</h2><span class="meta">2026</span></div>
+      <article class="project" data-reveal>
+        <a class="preview" href="forma/index.html" aria-label="Открыть сайт FORMA"><img src="previews/forma.webp" width="1000" height="625" loading="lazy" alt="Главная страница магазина FORMA"></a>
+        <div class="info">
+          <p class="meta">E-commerce · 3 страницы</p>
+          <h3>FORMA</h3>
+          <p>Концепт магазина интерьерных объектов. Поиск и сортировка, карточка товара, выбор количества и корзина с подсчётом суммы.</p>
+          <p class="tech">DOM · localStorage · Dialog · состояние корзины</p>
+          <div class="links"><a class="open" href="forma/index.html">Открыть сайт</a><a class="case" href="forma/catalog.html">Каталог</a></div>
+        </div>
+      </article>
+      <article class="project" data-reveal>
+        <a class="preview" href="orbita/index.html" aria-label="Открыть сайт ORBITA"><img src="previews/orbita.webp" width="1000" height="625" loading="lazy" alt="Интерактивная сцена цифровой выставки ORBITA"></a>
+        <div class="info">
+          <p class="meta">Creative development · 3 страницы</p>
+          <h3>ORBITA</h3>
+          <p>Цифровая выставка из световых частиц. Математические формы, морфинг и управление сценой мышью и касаниями.</p>
+          <p class="tech">Canvas 2D · Pointer Events · requestAnimationFrame</p>
+          <div class="links"><a class="open" href="orbita/index.html">Открыть сайт</a><a class="case" href="orbita/visit.html">Разбор анимации</a></div>
+        </div>
+      </article>
+    </section>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">От дизайна<br>до кода.</h2>
+      <div>
+        <p>Я учусь веб-разработке, люблю понятный код и интерфейсы с продуманной логикой. Интересуюсь интернет-магазинами, интерактивными проектами и разработкой веб-приложений.</p>
+        <p class="note">Работы — учебные концепты, созданные с помощью ИИ. Это не заказы реальных клиентов. Покупки и платежи не отправляются.</p>
+        <a class="open" href="https://github.com/Lokhard">Мой GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Алан / Web Portfolio</span><a href="#main">Наверх</a></footer>
+</body>
+</html>

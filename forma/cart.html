@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FORMA. Предметы для дома, свет и текстиль. Демонстрационный магазин.">
+<title>Корзина | FORMA</title><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/pages.css">
+<script defer src="js/data.js"></script><script defer src="js/cart-state.js"></script><script defer src="js/cart.js"></script><link rel="stylesheet" href="css/studio.css"></head>
+<body><a class="skip" href="#main">К содержанию</a><header class="head wrap">
+  <a class="mark" href="index.html" aria-label="FORMA, главная">FORMA<span>.</span></a>
+  <nav class="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="cart.html" aria-current="page">Корзина <span class="count" data-count>0</span></a></nav>
+</header>
+<main class="wrap" id="main"><header class="title rise"><p class="tag"><span></span> Твой выбор</p><h1>Корзина<span>.</span></h1><p class="lead">Проверь предметы и количество перед оформлением.</p></header>
+<noscript><p>Для работы корзины включи JavaScript.</p></noscript>
+<section class="cart" aria-label="Выбранные товары">
+  <div><div id="cart-items"></div><p class="status" id="cart-status" role="status"></p></div>
+  <aside class="summary"><h2>Итого</h2><p class="total" id="total">0 ₸</p>
+  <p>Это демонстрация: заказ не отправляется, оплата не списывается.</p>
+  <button class="btn" type="button" id="checkout" disabled>Оформить демозаказ <span aria-hidden="true">↗</span></button></aside>
+</section>
+<template id="row-template"><article class="row"><img alt="" width="500" height="240">
+  <div class="row-name"><h2></h2><p class="line-price"></p></div>
+  <div class="step"><button type="button" data-action="minus">−</button><output></output><button type="button" data-action="plus">+</button></div>
+  <button class="remove" data-action="remove" type="button">Убрать</button>
+</article></template></main>
+<footer class="foot wrap"><div><a class="mark" href="index.html">FORMA<span>.</span></a><p>Свет и предметы для дома.</p></div><div><a href="catalog.html">В каталог ↗</a><p>Демонстрационный магазин. Без оплаты и доставки.</p></div></footer><div class="wrap portfolio-back"><a href="../index.html">← Все проекты</a></div>
+</body></html>

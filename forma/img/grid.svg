@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 240" role="img" aria-label="Grid 06">
+  <defs>
+    <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#e7e6d4"/><stop offset="1" stop-color="#e7e6d4" stop-opacity=".62"/></linearGradient>
+    <linearGradient id="gloss" x2="1" y2=".3"><stop stop-color="#fff" stop-opacity=".35"/><stop offset=".32" stop-color="#8b8647"/><stop offset="1" stop-color="#8b8647"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h500v240H0z"/>
+  <path d="M0 181h500" stroke="#102011" opacity=".06"/>
+  <ellipse cx="259" cy="198" rx="95" ry="13" fill="#8b8647" opacity=".33" filter="url(#blur)"/>
+  <g fill="#8b8647"><path d="M172 101l114-28 65 30-3 72-114 26-63-31z" fill="url(#gloss)"/><path d="M172 101l114-28 65 30-115 28z" fill="#b0a96d"/><path d="M203 94l64 28m-34-37l64 28m-35-36l66 28m-104 21l117-30m-141 20l116-29m-30 41v61m-22-58v63m44-75v65m22-71v67" fill="none" stroke="#5e5b2d" opacity=".52" stroke-width="2"/><path d="M178 173l-9 14m18-10l-9 14m18-10l-9 14m18-10l-9 14m18-10l-9 14m18-10l-9 14" stroke="#8b8647" stroke-width="2"/></g>
+  <text x="20" y="29" font-family="monospace" font-size="10" letter-spacing="2" fill="#212735" opacity=".58">FORMA / 06</text>
+</svg>

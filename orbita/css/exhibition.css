@@ -1,0 +1,30 @@
+/* Full-width exhibition stage with responsive overlay. */
+:root { --bg: #090e11; --line: #304049; --ink: #e8edec; --lime: #c9fba6; }
+.exhibition .hero { position: relative; display: block; padding: 0; margin-top: 1.15rem; }
+.exhibition .scene { --glow: #203c2c; height: clamp(33rem, 55vw, 46rem); border-radius: 0; background: radial-gradient(ellipse at 70% 46%, var(--glow), transparent 65%), repeating-linear-gradient(0deg, transparent 0 47px, #9cb8b50d 47px 48px), repeating-linear-gradient(90deg, transparent 0 47px, #9cb8b50d 47px 48px), #0b1215; }
+.exhibition .scene[data-mode="wave"] { --glow: #183747; }
+.exhibition .scene[data-mode="sphere"] { --glow: #4b3324; }
+.exhibition .deck { position: absolute; left: clamp(1.4rem, 4.5vw, 4rem); top: 50%; transform: translateY(-50%); width: 48%; z-index: 2; pointer-events: none; }
+.exhibition .deck h1 { font-size: clamp(3.5rem,6.1vw,6.7rem); letter-spacing: -.085em; text-shadow: 0 4px 36px #090e11; }
+.exhibition .deck .button { pointer-events: auto; }
+.exhibition .scene-caption { left: auto; right: 1.2rem; top: 2.7rem; text-align: right; }
+.exhibition .hud { inset: 1rem 1.2rem auto; }
+.exhibition .controls { inset: auto 1.2rem 1rem; }
+.transport { display: flex; gap: .35rem; }
+.scene-meter { position: absolute; display: flex; gap: .55rem; align-items: center; right: 1.2rem; bottom: 4.5rem; color: var(--muted); font: .58rem var(--mono); pointer-events: none; }
+.scene-meter i { width: 4rem; height: 1px; background: var(--lime); opacity: .45; }
+.scene-guide { padding-block: .85rem 1.4rem; }
+.chapters { padding-block: clamp(2rem,6vw,5rem); border-top: 1px solid var(--line); }
+.chapter-header { display: grid; gap: .45rem; margin-bottom: 1.4rem; }
+.chapter-header p:not(.tag) { color: var(--muted); }
+.chapter-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.chapter { display: grid; border: 1px solid var(--line); padding: .65rem; gap: .5rem; text-decoration: none; overflow: hidden; transition: border-color .2s; }
+.chapter:hover { border-color: var(--lime); }
+.chapter img { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: cover; }
+.chapter span { color: var(--muted); font: .75rem var(--mono); }
+.chapter strong { font-size: 1.5rem; letter-spacing: -.06em; }
+@media(max-width: 900px) { .exhibition .hero { display: flex; flex-direction: column; gap: 1rem; } .exhibition .deck { position: static; transform: none; width: auto; padding: 1.2rem 0 .6rem; } .exhibition .deck h1 { font-size: clamp(3.1rem,10vw,5rem); } .exhibition .scene { height: clamp(22rem, 95vw, 31rem); } .exhibition .scene-caption { top: 2.3rem; right: .6rem; } .exhibition .hud { inset: .75rem .55rem auto; } .exhibition .controls { inset: auto .5rem .65rem; } .scene-meter { display: none; } .chapter-grid { grid-template-columns: 1fr; } }
+@media(max-width: 360px) { .exhibition .controls button { font-size: .67rem; padding-inline: .35rem; } }
+@media(max-width:900px) { .exhibition .hero { align-items: stretch; } .exhibition .scene { width: 100%; } .exhibition .controls { flex-wrap: wrap; } }
+
+@media(max-width:900px) { .exhibition .scene-caption { padding: .35rem; background: #090e11d9; } }

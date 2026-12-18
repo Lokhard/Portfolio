@@ -1,0 +1,28 @@
+/* Styles specific to the animation breakdown. */
+.case { padding-block: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--line); }
+.case p:not(.tag) { color: var(--muted); }
+.case h3 { margin: 0 0 .6rem; font-size: 1.15rem; line-height: 1.2; }
+.case-links { margin-top: 1.5rem; }
+.case-links a { color: var(--lime); text-decoration: underline; }
+.case code { font-family: var(--mono); }
+.case :is(h2, h3) { text-wrap: balance; }
+
+.steps, .rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.steps { margin: 1.8rem 0 0; padding: 0; list-style: none; }
+.steps li, .rules article { min-width: 0; padding: 1.2rem; border: 1px solid var(--line); background: var(--panel); border-radius: .4rem; }
+.steps strong, .steps span { display: block; }
+.steps strong { margin-bottom: .6rem; color: var(--lime); }
+.steps span { color: var(--muted); }
+.rules { margin-block: 1.5rem; }
+.rules p { margin: 0; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: start; gap: 1.5rem clamp(1.5rem, 5vw, 5rem); }
+.example { margin: 0; border-radius: .4rem; border: 1px solid var(--line); background: var(--panel); }
+.example figcaption { padding: .8rem 1rem; border-bottom: 1px solid var(--line); color: var(--lime); }
+.example pre { margin: 0; padding: 1rem; overflow: auto; background: #0d1715; font-size: .9rem; }
+.example p { margin: 0; padding: .9rem 1rem; font-size: .95rem; }
+.case-note { margin: 1rem 0 0; font-size: .9rem; }
+
+@media (max-width: 760px) {
+  .steps, .rules, .split { grid-template-columns: 1fr; }
+}

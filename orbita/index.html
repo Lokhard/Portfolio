@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивная выставка из трёх световых объектов.">
+  <meta name="theme-color" content="#101616">
+  <title>Формы притяжения · ORBITA</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/exhibition.css">
+  <script defer src="js/motion.js"></script>
+  <script defer src="js/orbit.js"></script>
+</head>
+<body class="exhibition">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top shell">
+    <a class="brand" href="index.html" aria-label="ORBITA, главная"><span class="mark" aria-hidden="true"></span>ORBITA</a>
+    <nav aria-label="Навигация"><a href="index.html" aria-current="page">Экспозиция</a><a href="objects.html">Объекты</a><a href="visit.html">О проекте</a></nav>
+  </header>
+  <main id="main"><section class="hero shell">
+      <div class="deck">
+        <p class="tag">Цифровая выставка / 2026</p>
+        <h1>Формы<br>притяжения<span>.</span></h1>
+        <p class="lede">Три объекта о том, что происходит, когда движение становится материалом.</p>
+        <a class="button" href="#chapters">Исследовать формы ↓</a>
+      </div>
+      <div class="scene" data-scene data-mode="torus">
+        <svg class="fallback" viewBox="0 0 500 500" aria-hidden="true">
+          <defs><radialGradient id="halo"><stop stop-color="#b9f28f" stop-opacity=".23"/><stop offset="1" stop-color="#b9f28f" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="250" cy="250" r="220" fill="url(#halo)"/>
+          <g fill="none" stroke="#a5d684" opacity=".55">
+            <ellipse cx="250" cy="250" rx="195" ry="116" transform="rotate(-30 250 250)"/>
+            <ellipse cx="250" cy="250" rx="150" ry="192" transform="rotate(-30 250 250)"/>
+            <ellipse cx="250" cy="250" rx="168" ry="138" transform="rotate(42 250 250)"/>
+            <circle cx="250" cy="250" r="185"/>
+          </g>
+        </svg>
+        <canvas aria-label="Абстрактная форма из световых точек" role="img"></canvas>
+        <div class="hud" aria-hidden="true"><span>● &nbsp; SIMULATION</span><span>GENERATIVE / 01—03</span></div>
+        <div class="scene-caption" aria-hidden="true"><span data-shape-number>01 / 03</span><strong data-shape-name>TORUS</strong><span data-shape-info>Кольцо · 1 458 точек</span></div>
+        <div class="controls" hidden>
+          <div class="modes" role="group" aria-label="Форма объекта">
+            <button type="button" data-mode="torus" aria-pressed="true">Тор</button>
+            <button type="button" data-mode="wave" aria-pressed="false">Волна</button>
+            <button type="button" data-mode="sphere" aria-pressed="false">Сфера</button>
+          </div>
+          <div class="transport"><button type="button" data-tour aria-pressed="false">Авто</button><button type="button" class="play" data-play aria-pressed="false">Пауза</button></div>
+        </div>
+        <div class="scene-meter" aria-hidden="true"><span>DEPTH / 3D PROJECTION</span><i></i><span data-frame-info>01</span></div>
+      </div>
+    </section>
+    <div class="scene-guide shell"><span>01 — 03 / ИНТЕРАКТИВНЫЕ ФОРМЫ</span><span>Двигай указатель или проведи пальцем по сцене горизонтально.</span></div>
+    <section class="chapters shell" id="chapters" aria-labelledby="chapters-title">
+      <div class="chapter-header"><p class="tag">01 — 03 / Атлас форм</p><h2 id="chapters-title">Геометрия в движении.</h2><p>Каждый объект — отдельная система. Выбери форму, чтобы увидеть её в симуляции.</p></div>
+      <div class="chapter-grid">
+        <a class="chapter" href="index.html?shape=torus"><img src="img/torus.webp" alt="Зелёный тор из частиц" width="800" height="520" loading="lazy"><span>01 / ЦИКЛ</span><strong>TORUS ↗</strong></a>
+        <a class="chapter" href="index.html?shape=wave"><img src="img/wave.webp" alt="Голубая волна из частиц" width="800" height="520" loading="lazy"><span>02 / ИМПУЛЬС</span><strong>WAVE ↗</strong></a>
+        <a class="chapter" href="index.html?shape=sphere"><img src="img/sphere.webp" alt="Золотая сфера из частиц" width="800" height="520" loading="lazy"><span>03 / ПОЛЕ</span><strong>SPHERE ↗</strong></a>
+      </div>
+    </section><section class="intro shell">
+      <div><p class="tag">Замысел</p><h2>Движение оставляет форму.</h2></div>
+      <div><p>Точки движутся по простым траекториям. С разных ракурсов они собираются в кольца, линии и сферы. Ни одна форма не нарисована заранее.</p><a class="line" href="visit.html">Как устроена выставка</a></div>
+    </section></main>
+  <footer class="foot shell"><a class="brand" href="index.html">ORBITA</a><p>Цифровая выставка · Портфолио-концепт · 2026</p><a href="../index.html">Все концепты</a></footer>
+</body>
+</html>

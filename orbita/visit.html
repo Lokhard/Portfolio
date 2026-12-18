@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как устроены интерактивные световые объекты ORBITA.">
+  <meta name="theme-color" content="#101616">
+  <title>Механика света: разбор анимации · ORBITA</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/case.css">
+  <script defer src="js/motion.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top shell">
+    <a class="brand" href="index.html" aria-label="ORBITA, главная"><span class="mark" aria-hidden="true"></span>ORBITA</a>
+    <nav aria-label="Навигация"><a href="index.html">Экспозиция</a><a href="objects.html">Объекты</a><a href="visit.html" aria-current="page">О проекте</a></nav>
+  </header>
+  <main id="main">
+    <section class="heading shell">
+      <p class="tag">Разбор проекта / Canvas 2D</p>
+      <h1>Механика<br>света<span>.</span></h1>
+      <p class="lede">Как 1 458 точек образуют объёмную фигуру на плоском экране и превращаются из тора в волну.</p>
+      <nav class="case-links" aria-label="Разделы разбора">
+        <a href="#pipeline">От точек к кадру</a>
+        <a href="#morph">Переход между формами</a>
+        <a href="#controls">Режимы движения</a>
+      </nav>
+    </section>
+
+    <section class="case shell" id="pipeline" aria-labelledby="pipeline-title">
+      <p class="tag">От исходных данных к экрану</p>
+      <h2 id="pipeline-title">Как рождается один кадр</h2>
+      <p>ORBITA задумывалась как интерактивный плакат для вымышленной выставки. У каждой фигуры один и тот же набор из 27 × 54 точек. Меняется формула, которая задаёт их положение в пространстве.</p>
+      <ol class="steps">
+        <li><strong>Геометрия</strong><span><code>torus()</code>, <code>wave()</code> и <code>sphere()</code> выдают каждой точке координаты <code>x, y, z</code>.</span></li>
+        <li><strong>Камера</strong><span><code>project()</code> поворачивает точки и пересчитывает их координаты для плоского экрана. Ближние отображаются крупнее и ярче.</span></li>
+        <li><strong>Кадр</strong><span><code>draw()</code> рисует дальние точки первыми, ближние поверх них. <code>requestAnimationFrame()</code> запрашивает следующий кадр.</span></li>
+      </ol>
+    </section>
+
+    <section class="case shell" id="morph" aria-labelledby="morph-title">
+      <div class="split">
+        <div>
+          <p class="tag">Морфинг</p>
+          <h2 id="morph-title">Фигура не исчезает. Точки переезжают.</h2>
+          <p>У точки с индексом <code>i</code> есть позиция в старой фигуре и такая же по индексу позиция в новой. Одна формула смешивает эти позиции отдельно по каждой оси. При <code>ratio = 0</code> точка остаётся на старом месте, при <code>ratio = 1</code> доходит до нового.</p>
+          <p>В рабочем коде переход занимает 0,95 секунды. Функция <code>morphProgress()</code> замедляет его в начале и в конце. Если нажать другую форму до конца перехода, новый путь начинается с текущих позиций точек.</p>
+        </div>
+        <figure class="example">
+          <figcaption>Из <code>js/orbit.js</code></figcaption>
+          <pre><code>function mix(a, b, ratio) {
+  return a + (b - a) * ratio;
+}</code></pre>
+          <p><strong>Проверка на одной оси:</strong><br>из 2 в 10, прогресс 25% → координата 4.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case shell" id="controls" aria-labelledby="controls-title">
+      <p class="tag">Управление и ограничения</p>
+      <h2 id="controls-title">Анимацией управляешь ты</h2>
+      <div class="rules">
+        <article><h3>Пауза и управление</h3><p>Фигуру можно сменить кнопками, в том числе с клавиатуры. Указатель мыши добавляет наклон сцены. При скрытой вкладке отрисовка останавливается.</p></article>
+        <article><h3>Без лишнего движения</h3><p>Если в системе включено уменьшение движения, сцена стартует на паузе. Без JavaScript остаётся статичная иллюстрация, а все три страницы доступны.</p></article>
+        <article><h3>Почему Canvas 2D</h3><p>Для абстрактных точек достаточно рисования без WebGL и сторонних библиотек. В этой версии нет 3D-моделей или физики: объём создаётся перспективой, яркостью и порядком отрисовки.</p></article>
+      </div>
+      <a class="button" href="index.html?shape=wave">Проверить переход в сцене</a>
+      <p class="case-note">Демонстрационный концепт, созданный с помощью ИИ. Не клиентский проект.</p>
+    </section>
+  </main>
+  <footer class="foot shell"><a class="brand" href="index.html">ORBITA</a><p>Цифровая выставка · Портфолио-концепт · 2026</p><a href="../index.html">Все концепты</a></footer>
+</body>
+</html>

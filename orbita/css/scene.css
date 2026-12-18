@@ -1,0 +1,60 @@
+.hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 1.5rem; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.deck { position: relative; z-index: 1; }
+.deck .button { margin-top: .7rem; }
+.scene {
+  position: relative;
+  min-width: 0;
+  height: clamp(26rem, 43vw, 41rem);
+  isolation: isolate;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 43%, #233c2e, transparent 70%),
+    repeating-linear-gradient(0deg, transparent 0 31px, #6b9c7920 31px 32px),
+    repeating-linear-gradient(90deg, transparent 0 31px, #6b9c7920 31px 32px),
+    #0b1212;
+}
+.scene canvas, .scene .fallback { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene canvas { display: none; }
+.scene.ready canvas { display: block; }
+.scene.ready .fallback { display: none; }
+.hud, .controls { position: absolute; display: flex; justify-content: space-between; gap: .45rem; left: .85rem; right: .85rem; }
+.hud { top: .75rem; color: var(--lime); font: 700 .8rem var(--mono); pointer-events: none; }
+.controls { align-items: flex-end; bottom: .75rem; }
+.modes { display: flex; gap: .25rem; }
+.controls button { cursor: pointer; min-height: 2.65rem; padding: .3rem .65rem; color: var(--ink); background: #101616ee; border: 1px solid var(--line); border-radius: 3px; font-size: .875rem; }
+.controls button:hover, .controls button[aria-pressed="true"] { background: var(--lime); color: var(--bg); border-color: var(--lime); }
+.gallery { padding-bottom: clamp(3rem, 9vw, 8rem); display: grid; gap: 1.25rem; }
+.object { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1rem, 6vw, 5rem); padding: 1rem; border: 1px solid var(--line); border-radius: .5rem; }
+.art { display: grid; place-items: center; position: relative; min-height: 15rem; overflow: hidden; background: radial-gradient(ellipse, #374f2c, #151f20 72%); color: var(--lime); }
+.art span { position: absolute; width: 56%; height: 47%; border: 1px solid currentColor; border-radius: 50%; box-shadow: inset 0 0 1.3rem #b7ff633a, 0 0 1.3rem #b7ff6326; transform: rotate(var(--angle)); }
+.art span:nth-child(1) { --angle: 35deg; }
+.art span:nth-child(2) { --angle: 92deg; }
+.art span:nth-child(3) { --angle: 145deg; }
+.wave { color: #89dded; background: radial-gradient(ellipse, #255263, #151f20 72%); }
+.wave span { height: 17%; border-radius: 80% 10% 80% 10%; transform: translateY(var(--shift, 0)) rotate(-13deg); }
+.wave span:first-child { --shift: -2rem; }
+.wave span:last-child { --shift: 2rem; }
+.sphere { color: #f1c58a; background: radial-gradient(ellipse, #604b2c, #151f20 72%); }
+.sphere span { width: 10rem; height: 10rem; }
+.sphere span:nth-child(2) { width: 5rem; }
+.sphere span:nth-child(3) { height: 5rem; transform: rotate(-20deg); }
+
+@media (max-width: 720px) {
+  .hero, .object { grid-template-columns: 1fr; }
+  .scene { height: clamp(22rem, 95vw, 29rem); }
+  .hud, .controls { left: .55rem; right: .55rem; }
+  .controls button { padding-inline: .48rem; }
+}
+
+/* Exhibition labels and a changing ambient color. */
+.scene { --glow: #385a31; touch-action: pan-y; background: radial-gradient(ellipse at 50% 48%, var(--glow), transparent 69%), repeating-linear-gradient(0deg, transparent 0 31px, #6b9c7916 31px 32px), repeating-linear-gradient(90deg, transparent 0 31px, #6b9c7916 31px 32px), #080e0e; }
+.scene[data-mode="wave"] { --glow: #164451; }
+.scene[data-mode="sphere"] { --glow: #51402b; }
+.scene-caption { position: absolute; top: 2.2rem; left: .85rem; display: grid; color: var(--muted); font: .7rem/1.4 var(--mono); pointer-events: none; }
+.scene-caption strong { font-size: clamp(1.3rem, 3vw, 2.4rem); color: var(--ink); letter-spacing: -.06em; }
+.scene-guide { display: flex; justify-content: space-between; gap: .65rem 1rem; flex-wrap: wrap; color: var(--muted); font: .75rem/1.5 var(--mono); padding-bottom: 1.2rem; }
+@media(max-width: 480px) { .scene-caption { top: 2rem; left: .55rem; } .scene-caption strong { font-size: 1.25rem; } }
+
+.art img { width: 100%; height: auto; display: block; }
